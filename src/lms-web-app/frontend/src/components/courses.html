@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Courses</title>
+    <link rel="stylesheet" href="../styles/tailwind.css">
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+    <header class="bg-blue-600 text-white p-4">
+        <h1 class="text-2xl">Courses</h1>
+        <nav>
+            <ul class="flex space-x-4">
+                <li><a href="dashboard.html" class="hover:underline">Dashboard</a></li>
+                <li><a href="login.html" class="hover:underline">Login</a></li>
+                <li><a href="register.html" class="hover:underline">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="p-4">
+        <section>
+            <h2 class="text-xl font-bold">Available Courses</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
+                <div class="border p-4 rounded shadow">
+                    <h3 class="font-semibold">Course Title 1</h3>
+                    <p>Description of Course 1.</p>
+                    <a href="#" class="text-blue-500 hover:underline">Enroll Now</a>
+                </div>
+                <div class="border p-4 rounded shadow">
+                    <h3 class="font-semibold">Course Title 2</h3>
+                    <p>Description of Course 2.</p>
+                    <a href="#" class="text-blue-500 hover:underline">Enroll Now</a>
+                </div>
+                <div class="border p-4 rounded shadow">
+                    <h3 class="font-semibold">Course Title 3</h3>
+                    <p>Description of Course 3.</p>
+                    <a href="#" class="text-blue-500 hover:underline">Enroll Now</a>
+                </div>
+                <!-- Add more courses as needed -->
+            </div>
+        </section>
+    </main>
+    <footer class="bg-gray-800 text-white text-center p-4">
+        <p>&copy; 2023 Learning Management System</p>
+    </footer>
+    <script src="../scripts/main.js"></script>
+</body>
+</html>
